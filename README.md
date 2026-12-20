@@ -29,7 +29,7 @@ Every key listed here works with OpenAI-compatible tooling (Cursor, Codex CLI, C
 | Cohere | <a href="https://dashboard.cohere.com/api-keys" target="_blank" rel="noopener">Get Key →</a> | No | 20 RPM |
 | NVIDIA NIM | <a href="https://build.nvidia.com/settings/api-keys" target="_blank" rel="noopener">Get Key →</a> | Phone | 1M context |
 | OpenRouter | <a href="https://openrouter.ai/workspaces/default/keys" target="_blank" rel="noopener">Get Key →</a> | Registration | 1K RPD |
-| GitHub Models | <a href="https://github.com/settings/models" target="_blank" rel="noopener">Get Key →</a> | No | Free tier |
+| Gonka Broker | <a href="https://app.gonkabroker.com/signup" target="_blank" rel="noopener">Get Key →</a> | No | ~1M tokens/month (shared) |
 | Cloudflare Workers AI | <a href="https://dash.cloudflare.com/profile/api-tokens" target="_blank" rel="noopener">Get Key →</a> | No | 10K neurons/day |
 | Cerebras | <a href="https://cloud.cerebras.ai/" target="_blank" rel="noopener">Get Key →</a> | No | 5 RPM |
 | Hugging Face | <a href="https://huggingface.co/settings/tokens" target="_blank" rel="noopener">Get Key →</a> | No | Free tier |
