@@ -46,6 +46,7 @@ Every key listed here works with OpenAI-compatible tooling (Cursor, Codex CLI, C
 | Glhf.chat | <a href="https://glhf.chat/" target="_blank" rel="noopener">Get Key →</a> | No | Unlimited for free models |
 | Grok (xAI) | <a href="https://console.x.ai/" target="_blank" rel="noopener">Get Key →</a> | Yes | $25/month free credits, resets monthly |
 | SiliconFlow | <a href="https://cloud.siliconflow.cn/account/ak" target="_blank" rel="noopener">Get Key →</a> | No | 30 RPM, 60K TPM |
+| dl.new | <a href="https://dl.new/keys" target="_blank" rel="noopener">Get Key →</a> | No | 10M DeepSeek V4.1 Flash tokens/week (95.5% caching applied) |
 
 > **Full list of all 23 providers:** <a href="https://freellms.org/providers" target="_blank" rel="noopener">freellms.org/providers</a>
 
